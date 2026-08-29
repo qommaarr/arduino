@@ -1,0 +1,23 @@
+#define red 4
+#define yellow 7
+#define green 5
+
+void setup() 
+{
+  pinMode(red,OUTPUT)
+  pinMode(yellow,OUTPUT)
+  pinMode(green,OUTPUT)
+}
+
+void loop() 
+{
+  digitalWrite(red,HIGH);
+  delay(3000);
+  digitalWrite(red,LOW);
+  digitalWrite(yellow,HIGH);
+  delay(2000);
+  digitalWrite(yellow,LOW);
+  digitalWrite(green,HIGH);
+  delay(3000);
+  digitalWrite(green,LOW);
+}
